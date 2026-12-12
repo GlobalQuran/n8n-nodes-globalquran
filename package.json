@@ -1,0 +1,68 @@
+{
+  "name": "n8n-nodes-globalquran",
+  "version": "0.1.0",
+  "description": "n8n node for Global Quran: the Quran in Arabic with about 95 translations, tafsir and transliteration, plus audio recitations. Works without an API key; usable as an AI agent tool.",
+  "license": "MIT",
+  "homepage": "https://github.com/GlobalQuran/n8n-nodes-globalquran#readme",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "n8n-node",
+    "globalquran",
+    "quran",
+    "koran",
+    "ayah",
+    "surah",
+    "quran translation",
+    "tafsir",
+    "recitation",
+    "islam",
+    "muslim"
+  ],
+  "author": {
+    "name": "Basit",
+    "email": "i@basit.me"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GlobalQuran/n8n-nodes-globalquran.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GlobalQuran/n8n-nodes-globalquran/issues"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/GlobalQuranApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/GlobalQuran/GlobalQuran.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "*",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
