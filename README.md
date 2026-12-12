@@ -63,7 +63,7 @@ Leave the credential empty to use the node without a key.
 
 ## Compatibility
 
-Built with the n8n node CLI (`@n8n/node-cli`) for n8n 1.x and 2.x on Node.js 20 and later. It has no runtime dependencies.
+Built with the n8n node CLI (`@n8n/node-cli`) and tested with n8n 2.49. It has no runtime dependencies.
 
 ## Usage
 
